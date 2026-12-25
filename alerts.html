@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alerts | DukaanAI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">Dukaan<span>AI.</span></div>
+
+        <div class="nav-title">Main Menu</div>
+        <nav>
+            <a href="index.html" class="nav-link">▦ Dashboard</a>
+            <a href="inventory.html" class="nav-link">▣ Inventory</a>
+            <a href="sales.html" class="nav-link">₹ Sales & Billing</a>
+            <a href="customers.html" class="nav-link">♙ Customers</a>
+            <a href="udhaar.html" class="nav-link">◷ Udhaar Records</a>
+            <a href="reports.html" class="nav-link">▤ Reports</a>
+            <a href="alerts.html" class="nav-link active">♧ Alerts</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h1 class="page-title">Smart Alerts</h1>
+                <p class="subtitle">
+                    Monitor low stock and pending customer payments.
+                </p>
+            </div>
+            <div class="profile">🏪 My Kirana Store</div>
+        </header>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p class="stat-label">Low Stock Items</p>
+                <h2 class="stat-value" id="lowStock">0</h2>
+                <p class="stat-note" style="color:#ea580c;">
+                    Products requiring attention
+                </p>
+            </div>
+
+            <div class="stat-card">
+                <p class="stat-label">Pending Udhaar</p>
+                <h2 class="stat-value" id="pendingCredit">₹0</h2>
+                <p class="stat-note" style="color:#dc2626;">
+                    Payments to collect
+                </p>
+            </div>
+
+        </section>
+
+        <section class="panel">
+            <h2>🔔 Active Notifications</h2>
+
+            <div id="alertsList">
+                <p class="empty-state">
+                    Loading alerts...
+                </p>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>💡 Recommended Actions</h2>
+
+            <div class="quick-actions">
+                <a href="inventory.html" class="btn">
+                    Manage Inventory
+                </a>
+
+                <a href="udhaar.html" class="btn btn-success">
+                    Manage Udhaar
+                </a>
+
+                <a href="reports.html" class="btn">
+                    View Reports
+                </a>
+            </div>
+        </section>
+
+        <footer style="text-align:center;padding:20px;color:#94a3b8;font-size:12px;">
+            © 2026 DukaanAI | Smart Alerts
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

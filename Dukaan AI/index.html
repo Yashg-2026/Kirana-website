@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DukaanAI | Smart Kirana Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">Dukaan<span>AI.</span></div>
+
+        <div class="nav-title">Main Menu</div>
+
+        <nav>
+            <a href="index.html" class="nav-link active">▦ Dashboard</a>
+            <a href="inventory.html" class="nav-link">▣ Inventory</a>
+            <a href="sales.html" class="nav-link">₹ Sales & Billing</a>
+            <a href="customers.html" class="nav-link">♙ Customers</a>
+            <a href="udhaar.html" class="nav-link">◷ Udhaar Records</a>
+            <a href="reports.html" class="nav-link">▤ Reports</a>
+            <a href="alerts.html" class="nav-link">♧ Alerts</a>
+        </nav>
+
+        <div class="nav-title">About</div>
+        <p style="padding:12px;color:#94a3b8;font-size:12px;">
+            Smart tools for local businesses.
+        </p>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h1 class="page-title">Dashboard</h1>
+                <p class="subtitle">Welcome to your smart shop management system.</p>
+            </div>
+
+            <div class="profile">🏪 My Kirana Store</div>
+        </header>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p class="stat-label">Total Sales</p>
+                <h2 class="stat-value" id="totalSales">₹0</h2>
+                <p class="stat-note">Recorded sales</p>
+            </div>
+
+            <div class="stat-card">
+                <p class="stat-label">Total Products</p>
+                <h2 class="stat-value" id="totalProducts">0</h2>
+                <p class="stat-note">Products in inventory</p>
+            </div>
+
+            <div class="stat-card">
+                <p class="stat-label">Low Stock Items</p>
+                <h2 class="stat-value" id="lowStock">0</h2>
+                <p class="stat-note" style="color:#ea580c;">Needs attention</p>
+            </div>
+
+            <div class="stat-card">
+                <p class="stat-label">Pending Udhaar</p>
+                <h2 class="stat-value" id="pendingCredit">₹0</h2>
+                <p class="stat-note" style="color:#dc2626;">Payments to collect</p>
+            </div>
+
+        </section>
+
+        <section class="content-grid">
+
+            <div class="panel">
+                <h2>Quick Actions</h2>
+
+                <div class="quick-actions">
+                    <a href="sales.html" class="btn">+ Record Sale</a>
+                    <a href="inventory.html" class="btn btn-success">+ Add Product</a>
+                    <a href="customers.html" class="btn">+ Add Customer</a>
+                    <a href="udhaar.html" class="btn">+ Add Udhaar</a>
+                </div>
+            </div>
+
+            <div class="panel">
+                <h2>Store Overview</h2>
+
+                <p style="color:#64748b;font-size:14px;margin-bottom:14px;">
+                    Total Customers
+                </p>
+
+                <h2 class="stat-value" id="totalCustomers">0</h2>
+
+                <p style="color:#64748b;font-size:14px;margin:15px 0 8px;">
+                    Total Sales Transactions
+                </p>
+
+                <h2 class="stat-value" id="totalTransactions">0</h2>
+            </div>
+
+        </section>
+
+        <section class="panel">
+            <h2>How DukaanAI Helps Your Business</h2>
+
+            <div class="content-grid">
+
+                <div>
+                    <h3 style="font-size:15px;margin-bottom:8px;">
+                        📦 Inventory Management
+                    </h3>
+                    <p class="subtitle">
+                        Track products, prices and available stock.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 style="font-size:15px;margin-bottom:8px;">
+                        💰 Sales Tracking
+                    </h3>
+                    <p class="subtitle">
+                        Record daily sales and monitor transactions.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 style="font-size:15px;margin-bottom:8px;">
+                        👥 Customer Management
+                    </h3>
+                    <p class="subtitle">
+                        Maintain customer details and records.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 style="font-size:15px;margin-bottom:8px;">
+                        🔔 Smart Alerts
+                    </h3>
+                    <p class="subtitle">
+                        Identify low stock and pending payments.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <footer style="text-align:center;padding:20px;color:#94a3b8;font-size:12px;">
+            © 2026 DukaanAI | Smart Kirana Store Management
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

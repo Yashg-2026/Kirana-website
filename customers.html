@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customers | DukaanAI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">Dukaan<span>AI.</span></div>
+
+        <div class="nav-title">Main Menu</div>
+        <nav>
+            <a href="index.html" class="nav-link">▦ Dashboard</a>
+            <a href="inventory.html" class="nav-link">▣ Inventory</a>
+            <a href="sales.html" class="nav-link">₹ Sales & Billing</a>
+            <a href="customers.html" class="nav-link active">♙ Customers</a>
+            <a href="udhaar.html" class="nav-link">◷ Udhaar Records</a>
+            <a href="reports.html" class="nav-link">▤ Reports</a>
+            <a href="alerts.html" class="nav-link">♧ Alerts</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h1 class="page-title">Customer Management</h1>
+                <p class="subtitle">Maintain customer information and payment records.</p>
+            </div>
+            <div class="profile">🏪 My Kirana Store</div>
+        </header>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p class="stat-label">Total Customers</p>
+                <h2 class="stat-value" id="totalCustomers">0</h2>
+                <p class="stat-note">Registered customers</p>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>➕ Add New Customer</h2>
+
+            <form onsubmit="addCustomer(event)">
+
+                <div class="form-group">
+                    <label>Customer Name</label>
+                    <input
+                        type="text"
+                        id="customerName"
+                        placeholder="Enter customer name"
+                        maxlength="80"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label>Mobile Number</label>
+                    <input
+                        type="tel"
+                        id="customerPhone"
+                        placeholder="Enter 10-digit mobile number"
+                        maxlength="10"
+                        pattern="[0-9]{10}"
+                        required>
+                </div>
+
+                <button type="submit" class="btn">
+                    Add Customer
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>👥 Customer Records</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer Name</th>
+                        <th>Mobile Number</th>
+                        <th>Pending Udhaar</th>
+                    </tr>
+                </thead>
+
+                <tbody id="customerTable">
+                    <tr>
+                        <td colspan="3" class="empty-state">
+                            No customers registered yet.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <footer style="text-align:center;padding:20px;color:#94a3b8;font-size:12px;">
+            © 2026 DukaanAI | Customer Management
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

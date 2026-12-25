@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Udhaar Management | DukaanAI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">Dukaan<span>AI.</span></div>
+
+        <div class="nav-title">Main Menu</div>
+        <nav>
+            <a href="index.html" class="nav-link">▦ Dashboard</a>
+            <a href="inventory.html" class="nav-link">▣ Inventory</a>
+            <a href="sales.html" class="nav-link">₹ Sales & Billing</a>
+            <a href="customers.html" class="nav-link">♙ Customers</a>
+            <a href="udhaar.html" class="nav-link active">◷ Udhaar Records</a>
+            <a href="reports.html" class="nav-link">▤ Reports</a>
+            <a href="alerts.html" class="nav-link">♧ Alerts</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h1 class="page-title">Udhaar Management</h1>
+                <p class="subtitle">Track customer credit and pending payments.</p>
+            </div>
+            <div class="profile">🏪 My Kirana Store</div>
+        </header>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p class="stat-label">Total Pending Udhaar</p>
+                <h2 class="stat-value" id="pendingCredit">₹0</h2>
+                <p class="stat-note" style="color:#dc2626;">Amount to collect</p>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>➕ Record New Udhaar</h2>
+
+            <form onsubmit="addCredit(event)">
+
+                <div class="form-group">
+                    <label>Select Customer</label>
+                    <select id="creditCustomer" required>
+                        <option value="">Select Customer</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Credit Amount (₹)</label>
+                    <input
+                        type="number"
+                        id="creditAmount"
+                        placeholder="Enter amount"
+                        min="0.01"
+                        step="0.01"
+                        required>
+                </div>
+
+                <button type="submit" class="btn">
+                    Save Udhaar
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>📒 Customer Credit Ledger</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer</th>
+                        <th>Amount</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="creditTable">
+                    <tr>
+                        <td colspan="5" class="empty-state">
+                            No Udhaar records available.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <footer style="text-align:center;padding:20px;color:#94a3b8;font-size:12px;">
+            © 2026 DukaanAI | Credit Management
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

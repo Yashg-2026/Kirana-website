@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Reports | DukaanAI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">Dukaan<span>AI.</span></div>
+
+        <div class="nav-title">Main Menu</div>
+        <nav>
+            <a href="index.html" class="nav-link">▦ Dashboard</a>
+            <a href="inventory.html" class="nav-link">▣ Inventory</a>
+            <a href="sales.html" class="nav-link">₹ Sales & Billing</a>
+            <a href="customers.html" class="nav-link">♙ Customers</a>
+            <a href="udhaar.html" class="nav-link">◷ Udhaar Records</a>
+            <a href="reports.html" class="nav-link active">▤ Reports</a>
+            <a href="alerts.html" class="nav-link">♧ Alerts</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h1 class="page-title">Business Reports</h1>
+                <p class="subtitle">Understand your shop's performance.</p>
+            </div>
+            <div class="profile">🏪 My Kirana Store</div>
+        </header>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p class="stat-label">Total Sales</p>
+                <h2 class="stat-value" id="reportSales">₹0</h2>
+                <p class="stat-note">Recorded revenue</p>
+            </div>
+
+            <div class="stat-card">
+                <p class="stat-label">Transactions</p>
+                <h2 class="stat-value" id="reportTransactions">0</h2>
+                <p class="stat-note">Total recorded sales</p>
+            </div>
+
+            <div class="stat-card">
+                <p class="stat-label">Outstanding Udhaar</p>
+                <h2 class="stat-value" id="reportCredit">₹0</h2>
+                <p class="stat-note" style="color:#dc2626;">Pending collection</p>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>📊 Business Performance Overview</h2>
+
+            <div style="margin-bottom:25px;">
+                <p class="stat-label">Sales Performance</p>
+                <p class="subtitle">
+                    Total value of all transactions recorded in DukaanAI.
+                </p>
+            </div>
+
+            <div style="margin-bottom:25px;">
+                <p class="stat-label">Customer Credit</p>
+                <p class="subtitle">
+                    Total amount of unpaid customer credit records.
+                </p>
+            </div>
+
+            <div>
+                <p class="stat-label">Transaction Activity</p>
+                <p class="subtitle">
+                    Total number of sales recorded in the system.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="panel">
+            <h2>📌 Important Business Information</h2>
+
+            <ul style="padding-left:20px;line-height:2;color:#64748b;font-size:14px;">
+                <li>Review sales regularly.</li>
+                <li>Monitor outstanding customer payments.</li>
+                <li>Maintain sufficient product inventory.</li>
+                <li>Review low-stock alerts before restocking.</li>
+            </ul>
+
+        </section>
+
+        <footer style="text-align:center;padding:20px;color:#94a3b8;font-size:12px;">
+            © 2026 DukaanAI | Business Reports
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
